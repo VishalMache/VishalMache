@@ -7,7 +7,7 @@
   <a href="https://www.linkedin.com/in/vishal-mache-10ba4632b/"><strong>LinkedIn ↗</strong></a>
 </p>
 
-I’m Vishal. I build Flutter apps, React dashboards, and the APIs behind them. I’m drawn to projects where people need to stay in sync, whether they’re meeting up on a trek or organizing a campus placement drive.
+I’m Vishal. I build mobile apps, web dashboards, and the APIs behind them. My projects range from sharing a live map on a trek to tracing an AI-generated claim back to the words that inspired it.
 
 ## Selected work
 
@@ -24,12 +24,12 @@ I’m Vishal. I build Flutter apps, React dashboards, and the APIs behind them. 
 ## Tech stack
 
 <p align="center">
-  <img width="420" src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,nodejs,python,firebase,supabase,postgres,prisma,docker&amp;perline=6" alt="Flutter, Dart, React, Next.js, TypeScript, Node.js, Python, Firebase, Supabase, PostgreSQL, Prisma, Docker" />
+  <img width="100%" src="assets/stack.svg" alt="Flutter, Dart, React, Next.js, TypeScript, Node.js, Python, Firebase, Supabase, PostgreSQL, Prisma, Docker" />
 </p>
 
 ## GitHub activity
 
-<img src="assets/activity.svg" width="100%" alt="GitHub contribution calendar and public repository count as of December 16, 2026" />
+<img src="assets/activity.svg" width="100%" alt="469 contributions, 130 active days and 19 public repositories as of December 16, 2026" />
 
 <p align="center">
   <a href="https://github.com/VishalMache?tab=repositories"><strong>Browse all repositories ↗</strong></a> &nbsp; · &nbsp;
