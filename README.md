@@ -1,4 +1,4 @@
-<img src="assets/intro.svg" width="100%" alt="Vishal Mache • Mobile and full-stack developer in India • Building Screenique" />
+<img src="assets/ink-intro.svg" width="100%" alt="Vishal Mache • Mobile and full-stack developer in India • Building Screenique" />
 
 <p align="center">
   <a href="#selected-work"><strong>Projects</strong></a> &nbsp; · &nbsp;
@@ -11,7 +11,7 @@ I’m Vishal. I build mobile apps, web dashboards, and the APIs behind them. My 
 
 ## Selected work
 
-<a href="https://screenique.in"><img src="assets/cinema.svg" width="100%" alt="Screenique • Good movies, better people • Flutter, React, TypeScript and Firebase" /></a>
+<a href="https://screenique.in"><img src="assets/ink-cinema.svg" width="100%" alt="Screenique • Good movies, better people • Flutter, React, TypeScript and Firebase" /></a>
 
 [**Visit Screenique ↗**](https://screenique.in) &nbsp; I’m building a place for people to connect over movies, from the mobile app to the web interface and Firebase backend.
 
@@ -24,12 +24,12 @@ I’m Vishal. I build mobile apps, web dashboards, and the APIs behind them. My 
 ## Tech stack
 
 <p align="center">
-  <img width="100%" src="assets/stack.svg" alt="Flutter, Dart, React, Next.js, TypeScript, Node.js, Python, Firebase, Supabase, PostgreSQL, Prisma, Docker" />
+  <img width="100%" src="assets/ink-stack.svg" alt="Flutter, Dart, React, Next.js, TypeScript, Node.js, Python, Firebase, Supabase, PostgreSQL, Prisma, Docker" />
 </p>
 
 ## GitHub activity
 
-<img src="assets/activity.svg" width="100%" alt="469 contributions, 130 active days and 19 public repositories as of December 16, 2026" />
+<img src="assets/ink-activity.svg" width="100%" alt="469 contributions, 130 active days and 19 public repositories as of December 16, 2026" />
 
 <p align="center">
   <a href="https://github.com/VishalMache?tab=repositories"><strong>Browse all repositories ↗</strong></a> &nbsp; · &nbsp;
