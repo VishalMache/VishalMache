@@ -1,37 +1,37 @@
-<img src="assets/hero.svg" width="100%" alt="Vishal Mache · Mobile and full-stack developer based in India" />
+<img src="assets/intro.svg" width="100%" alt="Vishal Mache • Mobile and full-stack developer in India • Building Screenique" />
 
-# Hi, I’m Vishal Mache 👋
+<p align="center">
+  <a href="#selected-work"><strong>Projects</strong></a> &nbsp; · &nbsp;
+  <a href="#tech-stack"><strong>Tech stack</strong></a> &nbsp; · &nbsp;
+  <a href="#github-activity"><strong>GitHub activity</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/vishal-mache-10ba4632b/"><strong>LinkedIn ↗</strong></a>
+</p>
 
-I’m a mobile and full-stack developer based in India. I build Flutter apps, React dashboards, and the APIs that connect them. I’m especially interested in what happens when several people use the same app at once, from friends sharing a live map to students tracking a campus placement drive.
+I’m Vishal. I build Flutter apps, React dashboards, and the APIs behind them. I’m drawn to projects where people need to stay in sync, whether they’re meeting up on a trek or organizing a campus placement drive.
 
-**[Connect on LinkedIn](https://www.linkedin.com/in/vishal-mache-10ba4632b/) · [Explore my repositories](https://github.com/VishalMache?tab=repositories)**
+## Selected work
 
-## What I’m building
+<a href="https://screenique.in"><img src="assets/cinema.svg" width="100%" alt="Screenique • Good movies, better people • Flutter, React, TypeScript and Firebase" /></a>
 
-[**Screenique**](https://screenique.in) is my project for people who want to connect over movies. I work across the Flutter app, the React and TypeScript web interface, and Firebase.
+[**Visit Screenique ↗**](https://screenique.in) &nbsp; I’m building a place for people to connect over movies, from the mobile app to the web interface and Firebase backend.
 
-<a href="https://screenique.in"><img src="assets/screenique-card.svg" width="100%" alt="Screenique — Good movies, better people. Visit screenique.in" /></a>
+| Project | Inside the build |
+| :--- | :--- |
+| **[SyncMe ↗](https://github.com/VishalMache/SyncMe)** | A live map for group trips. Supabase broadcasts GPS updates separately from room membership changes, and Android keeps sharing locations in the background.<br><br>`Flutter` `Supabase` `Google Maps` |
+| **[Idea Hunter ↗](https://github.com/VishalMache/Idea_hunter)** | A research tool that groups recurring complaints, links claims to quotes, and keeps conflicting evidence visible. It scores an idea’s potential separately from confidence in the evidence.<br><br>`Python` `Docker` `Alembic` |
+| **[CTMS ↗](https://github.com/VishalMache/CTMS)** | Two views of the same placement drive. Students apply and track their progress while placement officers coordinate drives and monitor results.<br><br>`React` `Node.js` `Prisma` `PostgreSQL` |
 
-## Selected projects
+## Tech stack
 
-### [SyncMe](https://github.com/VishalMache/SyncMe) · A live map for group trips
+<p align="center">
+  <img width="420" src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,ts,nodejs,python,firebase,supabase,postgres,prisma,docker&amp;perline=6" alt="Flutter, Dart, React, Next.js, TypeScript, Node.js, Python, Firebase, Supabase, PostgreSQL, Prisma, Docker" />
+</p>
 
-Friends join a group with a QR code or invite code, open a trip room, and see each other’s positions on a shared map. I use Supabase database events for room membership and broadcast channels for GPS updates. On Android, location sharing continues when the app is in the background.
+## GitHub activity
 
-`Flutter` `Dart` `Supabase Realtime` `Google Maps`
+<img src="assets/activity.svg" width="100%" alt="GitHub contribution calendar and public repository count as of December 16, 2026" />
 
-### [Idea Hunter](https://github.com/VishalMache/Idea_hunter) · Product research you can trace back to the source
-
-How do you tell a recurring problem from one loud complaint? Idea Hunter groups similar reports and links claims to direct quotes. It keeps contradictory evidence visible and scores an idea’s potential separately from the strength and freshness of the evidence.
-
-`Python` `Docker` `Alembic`
-
-### [CTMS](https://github.com/VishalMache/CTMS) · Campus training and placements
-
-I built two dashboards around the same placement process. Students maintain a profile, apply to companies, and track applications. Placement officers organize drives, send updates, and follow results across the campus.
-
-`React` `Node.js` `Express` `PostgreSQL` `Prisma`
-
----
-
-If you’re working on a mobile app or a real-time collaboration tool, [tell me what you’re building](https://www.linkedin.com/in/vishal-mache-10ba4632b/).
+<p align="center">
+  <a href="https://github.com/VishalMache?tab=repositories"><strong>Browse all repositories ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/vishal-mache-10ba4632b/"><strong>Connect on LinkedIn ↗</strong></a>
+</p>
