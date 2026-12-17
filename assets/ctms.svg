@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 294" width="360" height="294">
+<title>CTMS · CAMPUS PLACEMENTS</title>
+<defs>
+ <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1" fill="#222"/></pattern>
+ <pattern id="stripe" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V5" stroke="#111" stroke-width="2"/></pattern>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes float {0%,100%{transform:translateY(4px) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+.cap {transform-origin:180px 78px;animation:float 4s ease-in-out infinite}
+@keyframes tick {0%,18%{stroke-dashoffset:63}45%,100%{stroke-dashoffset:0}}
+.tick{animation:tick 4s ease infinite;stroke-dasharray:63}
+
+}
+</style>
+<rect width="360" height="294" rx="12" fill="white"/>
+<g fill="#101010">
+<path d="M0 10Q0 0 10 0H62L50 36H0Z"/>
+<text x="15" y="25" fill="white" font-family="monospace" font-size="18" font-weight="bold">04</text>
+<path d="M314 37L338 13M319 13H338V32" fill="none" stroke="#111" stroke-width="4"/>
+<g stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+<circle cx="176" cy="104" r="89" stroke="none" fill="url(#dots)"/>
+<path d="M58 65L32 57M67 51L54 28M293 71L316 61M285 54L298 35"/>
+<g class="cap">
+<path d="M111 72L112 124Q171 162 242 124L241 71Z"/>
+<path d="M115 99L178 126L237 99" stroke="white" stroke-width="2" fill="none"/>
+<path d="M66 66L175 22L289 65L177 113Z"/>
+<path d="M80 67L175 29L263 62" stroke="white" stroke-width="2" fill="none"/>
+<path d="M174 65L93 90V137" stroke-width="5" fill="none"/>
+<path d="M175 65L93 90" stroke="white" stroke-width="2"/>
+<ellipse cx="174" cy="65" rx="7" ry="4" fill="white" stroke="none"/>
+<path d="M93 120L83 148H103Z"/>
+</g>
+<g transform="rotate(-9 176 166)"><rect x="89" y="151" width="161" height="35" rx="16" fill="white"/>
+<path d="M93 177H215V185H100Z" fill="url(#stripe)" stroke="none"/>
+<ellipse cx="239" cy="168" rx="11" ry="17" fill="white"/><ellipse cx="239" cy="168" rx="5" ry="10"/>
+<path d="M159 151H178V186H159Z"/></g>
+<circle cx="255" cy="144" r="36" fill="white" stroke-width="5"/>
+<path class="tick" d="M236 144L249 157L274 130" stroke-width="8" fill="none"/>
+
+</g>
+<g text-anchor="middle"><text x="180" y="238" font-family="Georgia,serif" font-size="37" font-weight="bold">CTMS</text>
+<text x="180" y="272" font-size="17" font-family="monospace" font-weight="bold">CAMPUS PLACEMENTS</text></g>
+</g></svg>

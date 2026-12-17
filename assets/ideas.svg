@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 294" width="360" height="294">
+<title>Idea Hunter · EVIDENCE SEARCH</title>
+<defs>
+ <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1" fill="#222"/></pattern>
+ <pattern id="stripe" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V5" stroke="#111" stroke-width="2"/></pattern>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+
+@keyframes scan {0%,100%{transform:translate(-18px,10px)} 35%{transform:translate(22px,-19px)} 65%{transform:translate(27px,4px)}}
+.glass{animation:scan 6s ease-in-out infinite}
+
+}
+</style>
+<rect width="360" height="294" rx="12" fill="white"/>
+<g fill="#101010">
+<path d="M0 10Q0 0 10 0H62L50 36H0Z"/>
+<text x="15" y="25" fill="white" font-family="monospace" font-size="18" font-weight="bold">03</text>
+<path d="M314 37L338 13M319 13H338V32" fill="none" stroke="#111" stroke-width="4"/>
+<g stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+<circle cx="178" cy="108" r="90" stroke="none" fill="url(#dots)"/>
+<g transform="rotate(-10 146 109)"><rect x="83" y="41" width="127" height="145" rx="4"/><rect x="76" y="33" width="127" height="145" rx="4" fill="white"/>
+<path d="M94 53H162V66H94Z"/><path d="M95 83H179M95 95H167M95 108H176M95 121H164M95 135H184M95 148H132"/></g>
+<path d="M58 57L37 47M67 43L57 24M51 76L31 75"/>
+<g class="glass">
+<path d="M237 132L278 171" stroke-width="17"/>
+<path d="M252 145L280 172" stroke-width="24"/>
+<path d="M255 142L282 168" stroke="white" stroke-width="2"/>
+<circle cx="202" cy="99" r="56" fill="white" stroke-width="7"/>
+<path d="M161 88Q165 68 190 57M246 109Q241 130 222 138" stroke-width="2" fill="none"/>
+<path d="M176 90Q176 75 194 75V84Q185 84 185 94H195V113H176ZM207 90Q207 75 225 75V84Q216 84 216 94H226V113H207Z" stroke="none"/>
+</g>
+
+</g>
+<g text-anchor="middle"><text x="180" y="238" font-family="Georgia,serif" font-size="37" font-weight="bold">Idea Hunter</text>
+<text x="180" y="272" font-size="17" font-family="monospace" font-weight="bold">EVIDENCE SEARCH</text></g>
+</g></svg>
