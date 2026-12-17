@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 500" width="1080" height="500">
-<title>15 days current streak, 15 days longest streak, 474 contributions over 365 days</title>
+<title>15 days current streak, 15 days longest streak, 475 contributions over 365 days</title>
 <style>
 text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 .num { font:bold 65px Georgia,serif }
@@ -18,7 +18,7 @@ text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 <text class="date" x="180" y="180">04 Dec – 18 Dec 2026</text>
 <text class="date" x="540" y="180">04 Dec – 18 Dec 2026</text>
 <text class="date" x="900" y="180">133 active days out of 365</text>
-<text class="num" x="900" y="133">474</text>
+<text class="num" x="900" y="133">475</text>
 </g>
 <g fill="#111">
 <path class="flame" fill-rule="evenodd" d="M80 140C42 139 48 104 59 91Q61 103 68 104Q60 88 82 66Q80 84 95 96Q99 91 98 85C121 115 105 139 80 140M80 135Q62 129 80 107Q83 115 89 119Q96 132 80 135"/>
