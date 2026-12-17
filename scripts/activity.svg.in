@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 500" width="1080" height="500">
+<title>@current@ days current streak, @longest@ days longest streak, @total@ contributions over 365 days</title>
+<style>
+text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
+.num { font:bold 65px Georgia,serif }
+.head { font:bold 21px monospace;letter-spacing:1px }
+.date { font-size:20px;fill:#444 }
+@keyframes flicker {0%,100%{transform:scale(1,1)}45%{transform:skewX(-5deg) scale(.94,1.08)}70%{transform:skewX(3deg) scale(1.05,.97)}}
+@media (prefers-reduced-motion:no-preference){.flame{animation:flicker 1.6s ease-in-out infinite;transform-origin:80px 132px}}
+@media (prefers-reduced-motion:reduce){.snake{display:none}}
+</style>
+<rect width="1080" height="500" rx="12" fill="white"/>
+<path stroke="#111" stroke-width="2" d="M360 34v151M720 34v151M37 215H1043M37 435H1043"/>
+<g text-anchor="middle">
+<text class="head" x="180" y="53">CURRENT STREAK</text>
+<text class="head" x="540" y="53">LONGEST STREAK</text>
+<text class="head" x="900" y="53">CONTRIBUTIONS</text>
+<text class="date" x="180" y="180">@current_span@</text>
+<text class="date" x="540" y="180">@longest_span@</text>
+<text class="date" x="900" y="180">@active@ active days out of 365</text>
+<text class="num" x="900" y="133">@total@</text>
+</g>
+<g fill="#111">
+<path class="flame" fill-rule="evenodd" d="M80 140C42 139 48 104 59 91Q61 103 68 104Q60 88 82 66Q80 84 95 96Q99 91 98 85C121 115 105 139 80 140M80 135Q62 129 80 107Q83 115 89 119Q96 132 80 135"/>
+<path d="M420 77h42q0 37-18 40v12h13v7h-32v-7h13v-12q-18-3-18-40"/>
+<path d="M420 83h-10q0 22 21 24M462 83h10q0 22-21 24" stroke="#111" stroke-width="5" fill="none"/>
+<path d="M441 83l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1Z" fill="white"/>
+</g>
+<text x="130" y="133"><tspan class="num">@current@</tspan> @current_unit@</text>
+<text x="490" y="133"><tspan class="num">@longest@</tspan> @longest_unit@</text>
+<g class="months">@calendar@</g>
+<text x="38" y="477">Peak day · @peak@</text>
+<text x="540" text-anchor="middle" y="477">@repos@ public repositories</text>
+<text x="1042" text-anchor="end" y="477">Updated @date@</text>
+</svg>
