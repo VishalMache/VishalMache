@@ -38,7 +38,7 @@ I’m Vishal. I build mobile apps, web dashboards, and the APIs behind them. Lat
 <details>
 <summary><strong>How the streak and snake work</strong></summary>
 
-I count consecutive days with at least one contribution on my GitHub calendar. Today stays open until midnight in India, so a streak through yesterday still counts. The longest streak covers my full GitHub history.
+I count consecutive days with at least one contribution on my GitHub calendar. Today stays open until midnight in India, so a streak through yesterday still counts. The longest streak covers my full GitHub history
 
 The snake follows the busiest day of each week. The calendar shows the last 365 days, with darker squares for busier days.
 
