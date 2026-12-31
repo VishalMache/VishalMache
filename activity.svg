@@ -28,9 +28,7 @@ text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 </g>
 <text x="130" y="133"><tspan class="num">2</tspan> days</text>
 <text x="490" y="133"><tspan class="num">17</tspan> days</text>
-<g class="months"><text x="39" y="263">Jan</text>
-<rect x="38" y="356" width="16" height="16" rx="3" fill="#ededed"/>
-<rect x="38" y="375" width="16" height="16" rx="3" fill="#bdbdbd"/>
+<g class="months"><rect x="38" y="375" width="16" height="16" rx="3" fill="#bdbdbd"/>
 <rect x="38" y="394" width="16" height="16" rx="3" fill="#ededed"/>
 <rect x="57" y="280" width="16" height="16" rx="3" fill="#ededed"/>
 <rect x="57" y="299" width="16" height="16" rx="3" fill="#ededed"/>
@@ -405,6 +403,7 @@ text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 <rect x="1026" y="318" width="16" height="16" rx="3" fill="#ededed"/>
 <rect x="1026" y="337" width="16" height="16" rx="3" fill="#505050"/>
 <rect x="1026" y="356" width="16" height="16" rx="3" fill="#bdbdbd"/>
+<rect x="1026" y="375" width="16" height="16" rx="3" fill="#ededed"/>
 <defs><path id="route" d="M-30 383H46V383H65V402H84V326H103V345H122V345H141V402H160V288H179V326H198V364H217V288H236V383H255V364H274V345H293V326H312V345H331V345H350V307H369V307H388V402H407V402H426V307H445V307H464V364H483V307H502V307H521V383H540V383H559V383H578V364H597V345H616V402H635V307H654V345H673V402H692V402H711V383H730V402H749V288H768V288H787V288H806V288H825V326H844V326H863V288H882V383H901V364H920V288H939V288H958V383H977V307H996V288H1015V364H1034V288H1120"/></defs><g class="snake" stroke="#fff" stroke-width="2" fill="#111">
 <g><animateMotion dur="21s" begin="-10.785s" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion>
 <circle r="5.0"/>
@@ -439,5 +438,5 @@ text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 </g></g>
 <text x="38" y="477">Peak day · 32 on 06 Nov</text>
 <text x="540" text-anchor="middle" y="477">19 public repositories</text>
-<text x="1042" text-anchor="end" y="477">Updated 31 Dec 2026</text>
+<text x="1042" text-anchor="end" y="477">Updated 01 Jan 2027</text>
 </svg>
