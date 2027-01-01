@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 500" width="1080" height="500">
-<title>2 days current streak, 17 days longest streak, 517 contributions over 365 days</title>
+<title>0 days current streak, 17 days longest streak, 515 contributions over 365 days</title>
 <style>
 text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 .num { font:bold 65px Georgia,serif }
@@ -15,10 +15,10 @@ text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 <text class="head" x="180" y="53">CURRENT STREAK</text>
 <text class="head" x="540" y="53">LONGEST STREAK</text>
 <text class="head" x="900" y="53">CONTRIBUTIONS</text>
-<text class="date" x="180" y="180">30 Dec – 31 Dec 2026</text>
+<text class="date" x="180" y="180">No active days</text>
 <text class="date" x="540" y="180">04 Dec – 20 Dec 2026</text>
-<text class="date" x="900" y="180">140 active days out of 365</text>
-<text class="num" x="900" y="133">517</text>
+<text class="date" x="900" y="180">139 active days out of 365</text>
+<text class="num" x="900" y="133">515</text>
 </g>
 <g fill="#111">
 <path class="flame" fill-rule="evenodd" d="M80 140C42 139 48 104 59 91Q61 103 68 104Q60 88 82 66Q80 84 95 96Q99 91 98 85C121 115 105 139 80 140M80 135Q62 129 80 107Q83 115 89 119Q96 132 80 135"/>
@@ -26,10 +26,9 @@ text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 <path d="M420 83h-10q0 22 21 24M462 83h10q0 22-21 24" stroke="#111" stroke-width="5" fill="none"/>
 <path d="M441 83l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1Z" fill="white"/>
 </g>
-<text x="130" y="133"><tspan class="num">2</tspan> days</text>
+<text x="130" y="133"><tspan class="num">0</tspan> days</text>
 <text x="490" y="133"><tspan class="num">17</tspan> days</text>
-<g class="months"><rect x="38" y="375" width="16" height="16" rx="3" fill="#bdbdbd"/>
-<rect x="38" y="394" width="16" height="16" rx="3" fill="#ededed"/>
+<g class="months"><rect x="38" y="394" width="16" height="16" rx="3" fill="#ededed"/>
 <rect x="57" y="280" width="16" height="16" rx="3" fill="#ededed"/>
 <rect x="57" y="299" width="16" height="16" rx="3" fill="#ededed"/>
 <rect x="57" y="318" width="16" height="16" rx="3" fill="#ededed"/>
@@ -404,7 +403,8 @@ text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 <rect x="1026" y="337" width="16" height="16" rx="3" fill="#505050"/>
 <rect x="1026" y="356" width="16" height="16" rx="3" fill="#bdbdbd"/>
 <rect x="1026" y="375" width="16" height="16" rx="3" fill="#ededed"/>
-<defs><path id="route" d="M-30 383H46V383H65V402H84V326H103V345H122V345H141V402H160V288H179V326H198V364H217V288H236V383H255V364H274V345H293V326H312V345H331V345H350V307H369V307H388V402H407V402H426V307H445V307H464V364H483V307H502V307H521V383H540V383H559V383H578V364H597V345H616V402H635V307H654V345H673V402H692V402H711V383H730V402H749V288H768V288H787V288H806V288H825V326H844V326H863V288H882V383H901V364H920V288H939V288H958V383H977V307H996V288H1015V364H1034V288H1120"/></defs><g class="snake" stroke="#fff" stroke-width="2" fill="#111">
+<rect x="1026" y="394" width="16" height="16" rx="3" fill="#ededed"/>
+<defs><path id="route" d="M-30 402H46V402H65V402H84V326H103V345H122V345H141V402H160V288H179V326H198V364H217V288H236V383H255V364H274V345H293V326H312V345H331V345H350V307H369V307H388V402H407V402H426V307H445V307H464V364H483V307H502V307H521V383H540V383H559V383H578V364H597V345H616V402H635V307H654V345H673V402H692V402H711V383H730V402H749V288H768V288H787V288H806V288H825V326H844V326H863V288H882V383H901V364H920V288H939V288H958V383H977V307H996V288H1015V364H1034V288H1120"/></defs><g class="snake" stroke="#fff" stroke-width="2" fill="#111">
 <g><animateMotion dur="21s" begin="-10.785s" repeatCount="indefinite"><mpath xlink:href="#route"/></animateMotion>
 <circle r="5.0"/>
 </g>
@@ -438,5 +438,5 @@ text { fill:#111; font-family:Arial,sans-serif; font-size:21px }
 </g></g>
 <text x="38" y="477">Peak day · 32 on 06 Nov</text>
 <text x="540" text-anchor="middle" y="477">19 public repositories</text>
-<text x="1042" text-anchor="end" y="477">Updated 01 Jan 2027</text>
+<text x="1042" text-anchor="end" y="477">Updated 02 Jan 2027</text>
 </svg>
